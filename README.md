@@ -62,3 +62,4 @@ Learn the modulation routing grid before you touch the presets. Map one LFO to o
 u-he Zebra 2 is a trademark of u-he Software. This page is an independent write-up by a user and is not affiliated with or endorsed by the vendor. Patch behavior and module names may differ between versions.
 
 <!-- m:64026fd5ce -->
+
